@@ -40,7 +40,7 @@
   (error "Emacs version %s is older than required version %s"
 	 emacs-version my-minimum-emacs-version))
 
-(add-to-list 'load-path "~/.config/emacs/lisp/")
+(add-to-list 'load-path (file-name-concat user-emacs-directory "lisp"))
 (let ((file-name-handler-alist nil)  ; anti-regex speed loading hack
       (gc-cons-threshold 100000000)  ; delay garbage collection
       (debug-on-error t)
