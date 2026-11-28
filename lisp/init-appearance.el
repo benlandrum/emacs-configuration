@@ -10,8 +10,10 @@
 ;(load-theme 'solarized-light t)
 
 (let ((omarchy-file (file-name-concat user-emacs-directory "omarchy.el")))
-  (when (file-readable-p omarchy-file)
-    (load omarchy-file)))
+  (if (file-readable-p omarchy-file)
+      (load omarchy-file)
+    (use-package solarized-theme)
+    (load-theme 'solarized-light t)))
 
 ;; Hide the menu bar, tool bar, and scroll bars.
 (when (fboundp 'menu-bar-mode)   (menu-bar-mode   -1))
