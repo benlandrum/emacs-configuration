@@ -22,6 +22,8 @@
   (add-to-list 'display-buffer-alist
 	       '("\\*julia" (display-buffer-reuse-window display-buffer-same-window)))
   (set-variable 'split-height-threshold 15))
+(use-package nael)
+(use-package nael-lsp)
 
 (add-to-list 'auto-mode-alist '("\\.txx\\'" . c++-mode))
 
